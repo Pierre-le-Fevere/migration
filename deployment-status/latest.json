@@ -1,14 +1,12 @@
 {
-  "generatedAtUtc": "2026-12-07T08:00:05.9123814Z",
-  "generatedAt": "2026-12-07 08:00:00",
+  "generatedAtUtc": "2026-12-07T09:00:04.9491791Z",
+  "generatedAt": "2026-12-07 09:00:00",
   "sql": {
     "allGreen": 154,
     "total": 158,
     "findings": [
-      "\u003Cstrong\u003EGenerateKaluzaModel\u003C/strong\u003E: DEV=DIFF",
       "\u003Cstrong\u003EGetMigratedKaluzaCustomers\u003C/strong\u003E: ACC=DIFF",
-      "\u003Cstrong\u003EMapMigratedBalance\u003C/strong\u003E: INT=DIFF",
-      "\u003Cstrong\u003EMapRegister\u003C/strong\u003E: DEV=DIFF"
+      "\u003Cstrong\u003EMapMigratedBalance\u003C/strong\u003E: DEV=DIFF, ACC=DIFF, PRD=DIFF"
     ],
     "results": {
       "DEV": {
@@ -49,8 +47,8 @@
           "detail": ""
         },
         "GenerateKaluzaModel": {
-          "status": "DIFF",
-          "detail": "git=0d1c297dbb84 dev=cb78f99cbcad"
+          "status": "OK",
+          "detail": ""
         },
         "GetCustomersByLatestStatus": {
           "status": "OK",
@@ -137,16 +135,16 @@
           "detail": ""
         },
         "MapMigratedBalance": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=746faf08ec8b dev=4308cbf63440"
         },
         "MapMigratedPayments": {
           "status": "OK",
           "detail": ""
         },
         "MapRegister": {
-          "status": "DIFF",
-          "detail": "git=8725bfcf7130 dev=7b425b4214c3"
+          "status": "OK",
+          "detail": ""
         },
         "MapResidencyGroup": {
           "status": "OK",
@@ -307,8 +305,8 @@
           "detail": ""
         },
         "MapMigratedBalance": {
-          "status": "DIFF",
-          "detail": "git=4308cbf63440 int=746faf08ec8b"
+          "status": "OK",
+          "detail": ""
         },
         "MapMigratedPayments": {
           "status": "OK",
@@ -477,8 +475,8 @@
           "detail": ""
         },
         "MapMigratedBalance": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=746faf08ec8b acc=4308cbf63440"
         },
         "MapMigratedPayments": {
           "status": "OK",
@@ -647,8 +645,8 @@
           "detail": ""
         },
         "MapMigratedBalance": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=746faf08ec8b prd=4308cbf63440"
         },
         "MapMigratedPayments": {
           "status": "OK",
