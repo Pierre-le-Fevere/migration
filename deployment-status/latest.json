@@ -1,10 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-10T08:00:04.2581147Z",
-  "generatedAt": "2026-12-10 08:00:00",
+  "generatedAtUtc": "2026-12-10T09:00:04.7045311Z",
+  "generatedAt": "2026-12-10 09:00:00",
   "sql": {
-    "allGreen": 152,
+    "allGreen": 148,
     "total": 158,
     "findings": [
+      "\u003Cstrong\u003ECanILaunchNextBatch\u003C/strong\u003E: DEV=DIFF, INT=DIFF, ACC=DIFF, PRD=DIFF",
       "\u003Cstrong\u003EGetMigratedKaluzaCustomers\u003C/strong\u003E: ACC=DIFF",
       "\u003Cstrong\u003EMapGridfeeCost\u003C/strong\u003E: ACC=DIFF, PRD=DIFF",
       "\u003Cstrong\u003EMapMigratedBalance\u003C/strong\u003E: DEV=DIFF, ACC=DIFF, PRD=DIFF"
@@ -36,8 +37,8 @@
           "detail": ""
         },
         "CanILaunchNextBatch": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=dcf64b142154 dev=f9d3864aae25"
         },
         "ClaimFile": {
           "status": "OK",
@@ -206,8 +207,8 @@
           "detail": "Not applicable for this environment"
         },
         "CanILaunchNextBatch": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=dcf64b142154 int=f9d3864aae25"
         },
         "ClaimFile": {
           "status": "OK",
@@ -376,8 +377,8 @@
           "detail": "Not applicable for this environment"
         },
         "CanILaunchNextBatch": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=dcf64b142154 acc=f9d3864aae25"
         },
         "ClaimFile": {
           "status": "OK",
@@ -546,8 +547,8 @@
           "detail": "Not applicable for this environment"
         },
         "CanILaunchNextBatch": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=dcf64b142154 prd=f9d3864aae25"
         },
         "ClaimFile": {
           "status": "OK",
