@@ -1,12 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-11T14:00:04.3672883Z",
-  "generatedAt": "2026-12-11 14:00:00",
+  "generatedAtUtc": "2026-12-11T14:03:32.6316779Z",
+  "generatedAt": "2026-12-11 14:03:29",
   "sql": {
-    "allGreen": 153,
+    "allGreen": 154,
     "total": 158,
     "findings": [
       "\u003Cstrong\u003EGetMigratedKaluzaCustomers\u003C/strong\u003E: ACC=DIFF",
-      "\u003Cstrong\u003EMapGridfeeCost\u003C/strong\u003E: PRD=DIFF",
       "\u003Cstrong\u003EMapMigratedBalance\u003C/strong\u003E: DEV=DIFF, ACC=DIFF, PRD=DIFF"
     ],
     "results": {
@@ -622,8 +621,8 @@
           "detail": ""
         },
         "MapGridfeeCost": {
-          "status": "DIFF",
-          "detail": "git=eb5882b10b1a prd=3f26e88452d5"
+          "status": "OK",
+          "detail": ""
         },
         "MapHistoricalUsageCosts": {
           "status": "OK",
