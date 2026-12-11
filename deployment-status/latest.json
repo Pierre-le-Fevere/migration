@@ -1,13 +1,13 @@
 {
-  "generatedAtUtc": "2026-12-11T10:00:08.7914604Z",
-  "generatedAt": "2026-12-11 10:00:00",
+  "generatedAtUtc": "2026-12-11T11:00:05.1615478Z",
+  "generatedAt": "2026-12-11 11:00:00",
   "sql": {
-    "allGreen": 152,
+    "allGreen": 151,
     "total": 158,
     "findings": [
       "\u003Cstrong\u003EGetMigratedKaluzaCustomers\u003C/strong\u003E: ACC=DIFF",
       "\u003Cstrong\u003EMapGridfeeCost\u003C/strong\u003E: ACC=DIFF, PRD=DIFF",
-      "\u003Cstrong\u003EMapMigratedBalance\u003C/strong\u003E: DEV=DIFF, ACC=DIFF, PRD=DIFF"
+      "\u003Cstrong\u003EMapMigratedBalance\u003C/strong\u003E: DEV=DIFF, INT=DIFF, ACC=DIFF, PRD=DIFF"
     ],
     "results": {
       "DEV": {
@@ -306,8 +306,8 @@
           "detail": ""
         },
         "MapMigratedBalance": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=746faf08ec8b int=99f61572da62"
         },
         "MapMigratedPayments": {
           "status": "OK",
