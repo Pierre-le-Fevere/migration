@@ -1,13 +1,14 @@
 {
-  "generatedAtUtc": "2026-12-15T10:00:14.5478155Z",
-  "generatedAt": "2026-12-15 10:00:00",
+  "generatedAtUtc": "2026-12-15T11:00:05.7630871Z",
+  "generatedAt": "2026-12-15 11:00:00",
   "sql": {
-    "allGreen": 151,
+    "allGreen": 150,
     "total": 158,
     "findings": [
       "\u003Cstrong\u003EGetMigratedKaluzaCustomers\u003C/strong\u003E: ACC=DIFF",
       "\u003Cstrong\u003EMapAdvanceInvoice\u003C/strong\u003E: PRD=DIFF",
       "\u003Cstrong\u003EMapHistoricalUsageCosts\u003C/strong\u003E: PRD=DIFF",
+      "\u003Cstrong\u003EMapMandate\u003C/strong\u003E: PRD=DIFF",
       "\u003Cstrong\u003EMapMigratedBalance\u003C/strong\u003E: DEV=DIFF, ACC=DIFF, PRD=DIFF",
       "\u003Cstrong\u003EMapMigratedPayments\u003C/strong\u003E: PRD=DIFF"
     ],
@@ -636,8 +637,8 @@
           "detail": ""
         },
         "MapMandate": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=940f330c4b6f prd=a0c6d4279c87"
         },
         "MapMeter": {
           "status": "OK",
