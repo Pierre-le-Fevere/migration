@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-15T13:00:05.9967705Z",
-  "generatedAt": "2026-12-15 13:00:00",
+  "generatedAtUtc": "2026-12-15T14:00:06.5075893Z",
+  "generatedAt": "2026-12-15 14:00:00",
   "sql": {
     "allGreen": 150,
     "total": 158,
@@ -696,9 +696,11 @@
     }
   },
   "functions": {
-    "ok": 33,
+    "ok": 32,
     "total": 33,
-    "findings": [],
+    "findings": [
+      "\u003Cstrong\u003Eschema.gql\u003C/strong\u003E: DEV=DIFF"
+    ],
     "results": {
       "DEV": {
         "BuildSapEnvelopeFromWebhook": {
@@ -734,8 +736,8 @@
           "detail": ""
         },
         "schema.gql": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=2237f214f969 dev=7d3838553ba8"
         }
       },
       "INT": {
