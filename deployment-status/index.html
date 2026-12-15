@@ -43,17 +43,17 @@
 </style></head><body>
 <h1><button id="refreshBtn" title="Click to refresh this report now">&#x1F680;</button> NOVA Migration ADF &mdash; Deployment Status</h1>
 <div class="subtitle">
-  SQL: DEV reference (GIT branch sql/MVB1 not found; main fallback failed) &nbsp;|&nbsp;
-  Functions: content-hash comparison (SHA-256/12) &mdash; DEV reference (GIT branch sql/MVB1 not found; main fallback failed) &nbsp;|&nbsp;
-  Generated: 2026-12-14 15:00:00 UTC &nbsp;|&nbsp;
+  SQL: GIT branch sql/MVB1 is reference &nbsp;|&nbsp;
+  Functions: content-hash comparison (SHA-256/12) &mdash; GIT branch sql/MVB1 is reference &nbsp;|&nbsp;
+  Generated: 2026-12-15 07:00:00 UTC &nbsp;|&nbsp;
   Source: DeploymentStatusCheck Azure Function
 </div>
 <div style="margin-bottom:18px">
-  <span class="badge bad">SQL: 154/164 all-green</span>
+  <span class="badge bad">SQL: 151/158 all-green</span>
   <span class="badge ok">Functions: 33/33 all-green</span>
 </div>
 <div class="env-label">Errors per environment (SQL + Functions, excluding N/A)</div>
-<div class="cards"><div class="card ok"><div class="num">0</div><div>DEV</div></div><div class="card bad"><div class="num">4</div><div>INT</div></div><div class="card bad"><div class="num">3</div><div>ACC</div></div><div class="card bad"><div class="num">3</div><div>PRD</div></div></div>
+<div class="cards"><div class="card bad"><div class="num">1</div><div>DEV</div></div><div class="card ok"><div class="num">0</div><div>INT</div></div><div class="card bad"><div class="num">2</div><div>ACC</div></div><div class="card bad"><div class="num">4</div><div>PRD</div></div></div>
 <h2 style="color:#1a1a2e;font-size:.9rem;letter-spacing:.07em;text-transform:uppercase">
   &#x1F5C4;&#xFE0F; SQL Stored Procedures
 </h2>
@@ -70,15 +70,14 @@
 <tr class="row-ok"><td class="proc">DropTablesWithPrefix</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
 <tr class="row-ok"><td class="proc">GenerateKaluzaModel</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
 <tr class="row-ok"><td class="proc">GetCustomersByLatestStatus</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
-<tr class="row-bad"><td class="proc">GetMigratedKaluzaCustomers</td><td class="ok" title="">&#x2705; OK</td><td class="diff" title="dev=b7f5265a913b int=d4e04c782d9b">&#x274C; DIFF</td><td class="diff" title="dev=b7f5265a913b acc=127ec5e6e15e">&#x274C; DIFF</td><td class="na" title="Not applicable for this environment">&#x2014; N/A</td></tr>
-<tr class="row-bad"><td class="proc">GetMigratedKaluzaCustomersMetering</td><td class="ok" title="">&#x2705; OK</td><td class="diff" title="dev=5f514731212f int=ceeb0b07df06">&#x274C; DIFF</td><td class="diff" title="dev=5f514731212f acc=ceeb0b07df06">&#x274C; DIFF</td><td class="na" title="Not applicable for this environment">&#x2014; N/A</td></tr>
+<tr class="row-bad"><td class="proc">GetMigratedKaluzaCustomers</td><td class="na" title="Not applicable for this environment">&#x2014; N/A</td><td class="ok" title="">&#x2705; OK</td><td class="diff" title="git=d4e04c782d9b acc=127ec5e6e15e">&#x274C; DIFF</td><td class="na" title="Not applicable for this environment">&#x2014; N/A</td></tr>
+<tr class="row-ok"><td class="proc">GetMigratedKaluzaCustomersMetering</td><td class="na" title="Not applicable for this environment">&#x2014; N/A</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="na" title="Not applicable for this environment">&#x2014; N/A</td></tr>
 <tr class="row-ok"><td class="proc">GetSprnCount</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
 <tr class="row-ok"><td class="proc">InsertNewCustomer</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
-<tr class="row-ok"><td class="proc">LastMRDate</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
 <tr class="row-ok"><td class="proc">MapAccount</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
 <tr class="row-ok"><td class="proc">MapAccountHistory</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
 <tr class="row-ok"><td class="proc">MapAdvanceAmounts</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
-<tr class="row-bad"><td class="proc">MapAdvanceInvoice</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="diff" title="dev=8afa3b69dc04 prd=ee5168e67683">&#x274C; DIFF</td></tr>
+<tr class="row-bad"><td class="proc">MapAdvanceInvoice</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="diff" title="git=8afa3b69dc04 prd=ee5168e67683">&#x274C; DIFF</td></tr>
 <tr class="row-ok"><td class="proc">MapAgreement</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
 <tr class="row-ok"><td class="proc">MapBillingPreferences</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
 <tr class="row-ok"><td class="proc">MapConsumption</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
@@ -86,13 +85,13 @@
 <tr class="row-ok"><td class="proc">MapCustomerAccountRelationship</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
 <tr class="row-ok"><td class="proc">MapCustomerResidencyRelationship</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
 <tr class="row-ok"><td class="proc">MapGridfeeCost</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
-<tr class="row-bad"><td class="proc">MapHistoricalUsageCosts</td><td class="ok" title="">&#x2705; OK</td><td class="diff" title="dev=c360e1f9eb75 int=6793871b541b">&#x274C; DIFF</td><td class="diff" title="dev=c360e1f9eb75 acc=6793871b541b">&#x274C; DIFF</td><td class="diff" title="dev=c360e1f9eb75 prd=6793871b541b">&#x274C; DIFF</td></tr>
+<tr class="row-bad"><td class="proc">MapHistoricalUsageCosts</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="diff" title="git=e98c14106050 prd=6793871b541b">&#x274C; DIFF</td></tr>
 <tr class="row-ok"><td class="proc">MapIntervalData</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
 <tr class="row-ok"><td class="proc">MapMandate</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
 <tr class="row-ok"><td class="proc">MapMeter</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
 <tr class="row-ok"><td class="proc">MapMeterRead</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
-<tr class="row-bad"><td class="proc">MapMigratedBalance</td><td class="ok" title="">&#x2705; OK</td><td class="diff" title="dev=4308cbf63440 int=746faf08ec8b">&#x274C; DIFF</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
-<tr class="row-bad"><td class="proc">MapMigratedPayments</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="diff" title="dev=8b3a254c9ee3 prd=29945bcafca6">&#x274C; DIFF</td></tr>
+<tr class="row-bad"><td class="proc">MapMigratedBalance</td><td class="diff" title="git=746faf08ec8b dev=4308cbf63440">&#x274C; DIFF</td><td class="ok" title="">&#x2705; OK</td><td class="diff" title="git=746faf08ec8b acc=4308cbf63440">&#x274C; DIFF</td><td class="diff" title="git=746faf08ec8b prd=4308cbf63440">&#x274C; DIFF</td></tr>
+<tr class="row-bad"><td class="proc">MapMigratedPayments</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="diff" title="git=8b3a254c9ee3 prd=29945bcafca6">&#x274C; DIFF</td></tr>
 <tr class="row-ok"><td class="proc">MapRegister</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
 <tr class="row-ok"><td class="proc">MapResidencyGroup</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
 <tr class="row-ok"><td class="proc">MapSupplyPoint</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
@@ -104,7 +103,7 @@
 <tr class="row-ok"><td class="proc">SelectBatchToTreat</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td><td class="ok" title="">&#x2705; OK</td></tr>
 </tbody>
 </table>
-<div class="findings"><strong>Findings:</strong><ul><li><strong>GetMigratedKaluzaCustomers</strong>: INT=DIFF, ACC=DIFF</li><li><strong>GetMigratedKaluzaCustomersMetering</strong>: INT=DIFF, ACC=DIFF</li><li><strong>MapAdvanceInvoice</strong>: PRD=DIFF</li><li><strong>MapHistoricalUsageCosts</strong>: INT=DIFF, ACC=DIFF, PRD=DIFF</li><li><strong>MapMigratedBalance</strong>: INT=DIFF</li><li><strong>MapMigratedPayments</strong>: PRD=DIFF</li></ul></div>
+<div class="findings"><strong>Findings:</strong><ul><li><strong>GetMigratedKaluzaCustomers</strong>: ACC=DIFF</li><li><strong>MapAdvanceInvoice</strong>: PRD=DIFF</li><li><strong>MapHistoricalUsageCosts</strong>: PRD=DIFF</li><li><strong>MapMigratedBalance</strong>: DEV=DIFF, ACC=DIFF, PRD=DIFF</li><li><strong>MapMigratedPayments</strong>: PRD=DIFF</li></ul></div>
 <h2 style="color:#1a1a2e;font-size:.9rem;letter-spacing:.07em;text-transform:uppercase;margin-top:28px">
   &#x26A1; Azure Functions (content-based)
 </h2>
@@ -123,15 +122,15 @@
 </table>
 
 <div class="note">
-  &#x2705; = file content hash matches DEV reference &nbsp;|&nbsp;
-  &#x274C; DIFF = content differs from DEV reference &nbsp;|&nbsp;
+  &#x2705; = file content hash matches GIT branch sql/MVB1 &nbsp;|&nbsp;
+  &#x274C; DIFF = content differs from GIT branch sql/MVB1 &nbsp;|&nbsp;
   &#x2753; = hash missing (run deploy.ps1 once to enable full check)<br>
-  SQL: &#x2705; = matches DEV reference &nbsp;|&nbsp; &#x274C; DIFF = body differs from DEV reference
+  SQL: &#x2705; = matches GIT branch sql/MVB1 &nbsp;|&nbsp; &#x274C; DIFF = body differs from GIT branch sql/MVB1
   &nbsp;|&nbsp; &#x26A0;&#xFE0F; missing = not in DB
 </div>
 <script>
 (function(){
-  var VERSION = "2026-12-14 15:00:00";
+  var VERSION = "2026-12-15 07:00:00";
   var REFRESH_URL = "https://ms-dev-azfwe-oneb2c-migration-01.azurewebsites.net/api/DeploymentStatusRefresh";
   var KEY = "deploymentStatusRefreshPending";
   var btn = document.getElementById("refreshBtn");
