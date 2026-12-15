@@ -1,15 +1,14 @@
 {
-  "generatedAtUtc": "2026-12-14T15:05:07.5240993Z",
-  "generatedAt": "2026-12-14 15:00:00",
+  "generatedAtUtc": "2026-12-15T07:00:12.2854708Z",
+  "generatedAt": "2026-12-15 07:00:00",
   "sql": {
-    "allGreen": 154,
-    "total": 164,
+    "allGreen": 151,
+    "total": 158,
     "findings": [
-      "\u003Cstrong\u003EGetMigratedKaluzaCustomers\u003C/strong\u003E: INT=DIFF, ACC=DIFF",
-      "\u003Cstrong\u003EGetMigratedKaluzaCustomersMetering\u003C/strong\u003E: INT=DIFF, ACC=DIFF",
+      "\u003Cstrong\u003EGetMigratedKaluzaCustomers\u003C/strong\u003E: ACC=DIFF",
       "\u003Cstrong\u003EMapAdvanceInvoice\u003C/strong\u003E: PRD=DIFF",
-      "\u003Cstrong\u003EMapHistoricalUsageCosts\u003C/strong\u003E: INT=DIFF, ACC=DIFF, PRD=DIFF",
-      "\u003Cstrong\u003EMapMigratedBalance\u003C/strong\u003E: INT=DIFF",
+      "\u003Cstrong\u003EMapHistoricalUsageCosts\u003C/strong\u003E: PRD=DIFF",
+      "\u003Cstrong\u003EMapMigratedBalance\u003C/strong\u003E: DEV=DIFF, ACC=DIFF, PRD=DIFF",
       "\u003Cstrong\u003EMapMigratedPayments\u003C/strong\u003E: PRD=DIFF"
     ],
     "results": {
@@ -59,22 +58,18 @@
           "detail": ""
         },
         "GetMigratedKaluzaCustomers": {
-          "status": "OK",
-          "detail": ""
+          "status": "NA",
+          "detail": "Not applicable for this environment"
         },
         "GetMigratedKaluzaCustomersMetering": {
-          "status": "OK",
-          "detail": ""
+          "status": "NA",
+          "detail": "Not applicable for this environment"
         },
         "GetSprnCount": {
           "status": "OK",
           "detail": ""
         },
         "InsertNewCustomer": {
-          "status": "OK",
-          "detail": ""
-        },
-        "LastMRDate": {
           "status": "OK",
           "detail": ""
         },
@@ -143,8 +138,8 @@
           "detail": ""
         },
         "MapMigratedBalance": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=746faf08ec8b dev=4308cbf63440"
         },
         "MapMigratedPayments": {
           "status": "OK",
@@ -233,22 +228,18 @@
           "detail": ""
         },
         "GetMigratedKaluzaCustomers": {
-          "status": "DIFF",
-          "detail": "dev=b7f5265a913b int=d4e04c782d9b"
+          "status": "OK",
+          "detail": ""
         },
         "GetMigratedKaluzaCustomersMetering": {
-          "status": "DIFF",
-          "detail": "dev=5f514731212f int=ceeb0b07df06"
+          "status": "OK",
+          "detail": ""
         },
         "GetSprnCount": {
           "status": "OK",
           "detail": ""
         },
         "InsertNewCustomer": {
-          "status": "OK",
-          "detail": ""
-        },
-        "LastMRDate": {
           "status": "OK",
           "detail": ""
         },
@@ -297,8 +288,8 @@
           "detail": ""
         },
         "MapHistoricalUsageCosts": {
-          "status": "DIFF",
-          "detail": "dev=c360e1f9eb75 int=6793871b541b"
+          "status": "OK",
+          "detail": ""
         },
         "MapIntervalData": {
           "status": "OK",
@@ -317,8 +308,8 @@
           "detail": ""
         },
         "MapMigratedBalance": {
-          "status": "DIFF",
-          "detail": "dev=4308cbf63440 int=746faf08ec8b"
+          "status": "OK",
+          "detail": ""
         },
         "MapMigratedPayments": {
           "status": "OK",
@@ -408,21 +399,17 @@
         },
         "GetMigratedKaluzaCustomers": {
           "status": "DIFF",
-          "detail": "dev=b7f5265a913b acc=127ec5e6e15e"
+          "detail": "git=d4e04c782d9b acc=127ec5e6e15e"
         },
         "GetMigratedKaluzaCustomersMetering": {
-          "status": "DIFF",
-          "detail": "dev=5f514731212f acc=ceeb0b07df06"
+          "status": "OK",
+          "detail": ""
         },
         "GetSprnCount": {
           "status": "OK",
           "detail": ""
         },
         "InsertNewCustomer": {
-          "status": "OK",
-          "detail": ""
-        },
-        "LastMRDate": {
           "status": "OK",
           "detail": ""
         },
@@ -471,8 +458,8 @@
           "detail": ""
         },
         "MapHistoricalUsageCosts": {
-          "status": "DIFF",
-          "detail": "dev=c360e1f9eb75 acc=6793871b541b"
+          "status": "OK",
+          "detail": ""
         },
         "MapIntervalData": {
           "status": "OK",
@@ -491,8 +478,8 @@
           "detail": ""
         },
         "MapMigratedBalance": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=746faf08ec8b acc=4308cbf63440"
         },
         "MapMigratedPayments": {
           "status": "OK",
@@ -596,10 +583,6 @@
           "status": "OK",
           "detail": ""
         },
-        "LastMRDate": {
-          "status": "OK",
-          "detail": ""
-        },
         "MapAccount": {
           "status": "OK",
           "detail": ""
@@ -614,7 +597,7 @@
         },
         "MapAdvanceInvoice": {
           "status": "DIFF",
-          "detail": "dev=8afa3b69dc04 prd=ee5168e67683"
+          "detail": "git=8afa3b69dc04 prd=ee5168e67683"
         },
         "MapAgreement": {
           "status": "OK",
@@ -646,7 +629,7 @@
         },
         "MapHistoricalUsageCosts": {
           "status": "DIFF",
-          "detail": "dev=c360e1f9eb75 prd=6793871b541b"
+          "detail": "git=e98c14106050 prd=6793871b541b"
         },
         "MapIntervalData": {
           "status": "OK",
@@ -665,12 +648,12 @@
           "detail": ""
         },
         "MapMigratedBalance": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=746faf08ec8b prd=4308cbf63440"
         },
         "MapMigratedPayments": {
           "status": "DIFF",
-          "detail": "dev=8b3a254c9ee3 prd=29945bcafca6"
+          "detail": "git=8b3a254c9ee3 prd=29945bcafca6"
         },
         "MapRegister": {
           "status": "OK",
