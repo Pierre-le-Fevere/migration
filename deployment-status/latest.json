@@ -1,15 +1,15 @@
 {
-  "generatedAtUtc": "2026-12-22T12:42:48.5114311Z",
-  "generatedAt": "2026-12-22 12:42:42",
+  "generatedAtUtc": "2026-12-22T12:44:17.0043831Z",
+  "generatedAt": "2026-12-22 12:44:13",
   "sql": {
-    "allGreen": 148,
+    "allGreen": 145,
     "total": 158,
     "findings": [
       "\u003Cstrong\u003ECanILaunchNextBatch\u003C/strong\u003E: PRD=DIFF",
       "\u003Cstrong\u003EGetMigratedKaluzaCustomers\u003C/strong\u003E: ACC=DIFF",
       "\u003Cstrong\u003EMapAdvanceInvoice\u003C/strong\u003E: PRD=DIFF",
-      "\u003Cstrong\u003EMapConsumption\u003C/strong\u003E: DEV=DIFF",
-      "\u003Cstrong\u003EMapHistoricalUsageCosts\u003C/strong\u003E: DEV=DIFF, PRD=DIFF",
+      "\u003Cstrong\u003EMapConsumption\u003C/strong\u003E: INT=DIFF, ACC=DIFF, PRD=DIFF",
+      "\u003Cstrong\u003EMapHistoricalUsageCosts\u003C/strong\u003E: INT=DIFF, ACC=DIFF, PRD=DIFF",
       "\u003Cstrong\u003EMapMigratedBalance\u003C/strong\u003E: DEV=DIFF, ACC=DIFF, PRD=DIFF",
       "\u003Cstrong\u003EMapMigratedPayments\u003C/strong\u003E: PRD=DIFF"
     ],
@@ -100,8 +100,8 @@
           "detail": ""
         },
         "MapConsumption": {
-          "status": "DIFF",
-          "detail": "git=f0c453ea6338 dev=8d2600e8a2f3"
+          "status": "OK",
+          "detail": ""
         },
         "MapCustomer": {
           "status": "OK",
@@ -120,8 +120,8 @@
           "detail": ""
         },
         "MapHistoricalUsageCosts": {
-          "status": "DIFF",
-          "detail": "git=e98c14106050 dev=786b8fea5052"
+          "status": "OK",
+          "detail": ""
         },
         "MapIntervalData": {
           "status": "OK",
@@ -270,8 +270,8 @@
           "detail": ""
         },
         "MapConsumption": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=8d2600e8a2f3 int=f0c453ea6338"
         },
         "MapCustomer": {
           "status": "OK",
@@ -290,8 +290,8 @@
           "detail": ""
         },
         "MapHistoricalUsageCosts": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=786b8fea5052 int=e98c14106050"
         },
         "MapIntervalData": {
           "status": "OK",
@@ -440,8 +440,8 @@
           "detail": ""
         },
         "MapConsumption": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=8d2600e8a2f3 acc=f0c453ea6338"
         },
         "MapCustomer": {
           "status": "OK",
@@ -460,8 +460,8 @@
           "detail": ""
         },
         "MapHistoricalUsageCosts": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=786b8fea5052 acc=e98c14106050"
         },
         "MapIntervalData": {
           "status": "OK",
@@ -610,8 +610,8 @@
           "detail": ""
         },
         "MapConsumption": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=8d2600e8a2f3 prd=f0c453ea6338"
         },
         "MapCustomer": {
           "status": "OK",
@@ -631,7 +631,7 @@
         },
         "MapHistoricalUsageCosts": {
           "status": "DIFF",
-          "detail": "git=e98c14106050 prd=6793871b541b"
+          "detail": "git=786b8fea5052 prd=6793871b541b"
         },
         "MapIntervalData": {
           "status": "OK",
