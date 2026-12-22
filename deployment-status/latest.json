@@ -1,11 +1,11 @@
 {
-  "generatedAtUtc": "2026-12-22T07:00:14.5558226Z",
-  "generatedAt": "2026-12-22 07:00:00",
+  "generatedAtUtc": "2026-12-22T08:00:05.2566162Z",
+  "generatedAt": "2026-12-22 08:00:00",
   "sql": {
-    "allGreen": 150,
+    "allGreen": 149,
     "total": 158,
     "findings": [
-      "\u003Cstrong\u003ECanILaunchNextBatch\u003C/strong\u003E: PRD=DIFF",
+      "\u003Cstrong\u003ECanILaunchNextBatch\u003C/strong\u003E: DEV=DIFF, PRD=DIFF",
       "\u003Cstrong\u003EGetMigratedKaluzaCustomers\u003C/strong\u003E: ACC=DIFF",
       "\u003Cstrong\u003EMapAdvanceInvoice\u003C/strong\u003E: PRD=DIFF",
       "\u003Cstrong\u003EMapHistoricalUsageCosts\u003C/strong\u003E: PRD=DIFF",
@@ -39,8 +39,8 @@
           "detail": ""
         },
         "CanILaunchNextBatch": {
-          "status": "OK",
-          "detail": ""
+          "status": "DIFF",
+          "detail": "git=dcf64b142154 dev=f9d3864aae25"
         },
         "ClaimFile": {
           "status": "OK",
